@@ -18,6 +18,14 @@ In this lab I:
 
 **Tools used:** Microsoft Entra admin center, Microsoft 365 admin center
 
+## What I Learned
+
+- **License the group, not the person.** Membership grants and removes the license automatically, so there are no tickets and no forgotten removals.
+- **Assign direct members only.** Nested groups don't pass licenses down, so license the group that holds the users directly.
+- **Seats are a hard limit.** Members can't outnumber licenses, and extra members show up as a "Buy more licenses to assign to this group" error when assigning licenses to a group.
+- **Add-ons need their base license.** ID Governance needs P2 on the same user.
+- **Errors appear in the background.** Check the group's Licenses page to find them, or look in the Microsoft 365 license page.
+
 ## Walkthrough
 
 ### 1. Pick the test user
@@ -131,10 +139,3 @@ Nested groups checked, with no licenses assigned:
 
 I removed Daniel from the groups and added Jamarius in his place for now.
 
-## What I Learned
-
-- **License the group, not the person.** Membership grants and removes the license automatically, so there are no tickets and no forgotten removals.
-- **Assign direct members only.** Nested groups don't pass licenses down, so license the group that holds the users directly.
-- **Seats are a hard limit.** Members can't outnumber licenses, and extra members show up as a "Buy more licenses to assign to this group" error when assigning licenses to a group.
-- **Add-ons need their base license.** ID Governance needs P2 on the same user.
-- **Errors appear in the background.** Check the group's Licenses page to find them, or look in the Microsoft 365 license page.
