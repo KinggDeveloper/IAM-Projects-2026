@@ -24,7 +24,7 @@ In this lab I:
 
 I used Daniel Wilson (Sr IT Staff), the person in the lab's example. I opened him under **Users** and confirmed he is synced from on-premises.
 
-![Daniel Wilson's user profile showing on-premises sync enabled](images/group-based-licensing/step-01.png)
+![Daniel Wilson's user profile showing on-premises sync enabled](step-01.png)
 
 Next I set his **Usage location** (Edit properties > Settings), in this case United States. Group licensing falls back to the tenant's location when a user has none, and it never changes a value that's already set. Setting it myself means it can't cause a surprise.
 
